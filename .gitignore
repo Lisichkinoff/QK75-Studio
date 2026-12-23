@@ -1,0 +1,8 @@
+/build/
+/QK75-Studio.exe
+*.pdb
+
+# Local keyboard profiles can contain unencrypted macros.
+/*.json
+/Backups/
+/Profiles/
